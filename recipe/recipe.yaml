@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   python_min: "3.12"
-  version: "0.17.0"
+  version: "0.17.1"
 
 package:
   name: growbikenet
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/growbikenet/growbikenet-${{ version }}.tar.gz
-  sha256: 27b21db8017beae149b250f1a39139fb28de55d3904980473cb7bba8e443716f
+  sha256: c5d9821f136269fc5930ce002881f8c5c20a80b91f74ebeb054d80b2256e595f
 
 build:
   number: 0
